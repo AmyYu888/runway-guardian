@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Runway Guardian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="frame">
+  <header class="top">
+    <a href="#/" class="logo" aria-label="Runway Guardian home">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#f2f4f3"/><circle cx="19.5" cy="18" r="8" fill="#0b0c0c"/><circle cx="20.5" cy="19" r="3.2" fill="#a9c2b0"/></svg>
+      <span>Runway Guardian</span>
+    </a>
+    <nav class="pillnav" id="nav">
+      <a href="#/" data-r="home">Home</a>
+      <a href="#/monitor" data-r="monitor">Monitoring</a>
+      <a href="#/insights" data-r="insights">Spend Insights</a>
+      <a href="#/runway" data-r="runway">Runway</a>
+      <a href="#/trust" data-r="trust">Trust</a>
+      <span class="navsep"></span>
+      <span class="datapill" id="datapill" title="">Connecting…</span>
+    </nav>
+    <div class="org" id="org"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span id="orgname">—</span></div>
+  </header>
+  <main id="view"></main>
+  <footer class="foot">
+    <span>Runway Guardian · read-only financial decision support · data via Seapoint MCP</span>
+    <span id="footsrc"></span>
+  </footer>
+</div>
+
+<!-- Floating finance agent -->
+<button class="bot" id="botBtn" aria-label="Ask your finance agent">
+  <span class="bot-ring"></span>
+  <svg class="bot-face" viewBox="0 0 48 48" aria-hidden="true">
+    <line x1="24" y1="6" x2="24" y2="12" stroke="#cfe0d4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="24" cy="5" r="2.4" fill="#a9c2b0"/>
+    <rect x="9" y="12" width="30" height="24" rx="10" fill="#151818" stroke="#cfe0d4" stroke-opacity=".5"/>
+    <rect class="eye" x="16" y="20" width="4.5" height="7" rx="2.2" fill="#e9f3ec"/>
+    <rect class="eye" x="27.5" y="20" width="4.5" height="7" rx="2.2" fill="#e9f3ec"/>
+    <path d="M19 31.5q5 3 10 0" stroke="#a9c2b0" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <rect x="5" y="20" width="4" height="8" rx="2" fill="#2a3030"/><rect x="39" y="20" width="4" height="8" rx="2" fill="#2a3030"/>
+  </svg>
+  <span class="bot-tag">Ask Guardian</span>
+</button>
+<section class="chat" id="chat" aria-label="Finance agent" hidden>
+  <div class="chat-glow"></div>
+  <header class="chat-head">
+    <div class="chat-avatar"><svg viewBox="0 0 48 48"><rect x="9" y="12" width="30" height="24" rx="10" fill="#151818" stroke="#cfe0d4" stroke-opacity=".5"/><rect x="16" y="20" width="4.5" height="7" rx="2.2" fill="#e9f3ec"/><rect x="27.5" y="20" width="4.5" height="7" rx="2.2" fill="#e9f3ec"/></svg></div>
+    <div><div class="chat-title">Guardian · Finance agent</div><div class="chat-sub" id="chatsub">Reads Seapoint data · never moves money</div></div>
+    <button class="iconbtn" id="chatClose" aria-label="Close">✕</button>
+  </header>
+  <div class="msgs" id="msgs">
+    <div class="m a">Hi, I'm Guardian. Ask me about spend, vendors, anomalies or runway. I pull the numbers from Seapoint, compute them in code and show my evidence.</div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <form class="ask" id="ask"><input id="q" placeholder="Ask about your finances…" autocomplete="off"><button class="send" aria-label="Send">↑</button></form>
+</section>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>

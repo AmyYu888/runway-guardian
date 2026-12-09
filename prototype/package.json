@@ -1,0 +1,17 @@
+{
+  "name": "runway-guardian",
+  "version": "0.1.0",
+  "description": "AI financial monitoring & Q&A agent on Seapoint MCP",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "selftest": "node selftest.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
