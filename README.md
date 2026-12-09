@@ -9,7 +9,8 @@ Built in about two hours at the **Seapoint FinOps Hackathon** (London, October 2
 ![Runway Guardian home page](docs/screenshots/home.png)
 
 **[Live app on Claude](https://claude.ai/artifact/BZbR3cVd6RftfdTtkpYXv9)**: uses your own Seapoint connector for live data and the AI agent.
-**Demo with fictional data**: open `web/index.html` in any browser, or turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch `main`, folder `/`). A fictional company is generated in the page, so every view works without an account.
+
+**[Try the demo](https://amyyu888.github.io/runway-guardian/)**: runs in any browser. A fictional company is generated in the page, so every view works without an account.
 
 ---
 
@@ -74,7 +75,7 @@ docs/               Hackathon brief, demo script, write-up and screenshots.
 
 ## Run it
 
-**Demo:** open `web/index.html` in a browser, or enable GitHub Pages (the root `index.html` redirects to the app).
+**Demo:** https://amyyu888.github.io/runway-guardian/ (or open `web/index.html` locally).
 
 **Prototype server** (Node 20+):
 
